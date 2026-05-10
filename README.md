@@ -46,7 +46,7 @@ The part that took me the longest to understand was how gradients flow backwards
 
 
 
-bashgit clone https://github.com/YOUR\_USERNAME/neural-network-numpy
+bashgit clone https://github.com/lakshay2108/neural-network-numpy
 
 cd neural-network-numpy
 
